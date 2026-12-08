@@ -2,7 +2,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/noahfulgado-dev?style=social)](https://github.com/noahfulgado-dev)
 
-I'm a passionate developer learning to build amazing web experiences. Currently exploring the world of **web development** and **open source**.
+I'm a passionate developer learning to build amazing web experiences. Currently exploring the world of **web development**.
 
 ---
 
